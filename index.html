@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPortal - Панель керування</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f5f7fa;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        }
+        .navbar-brand {
+            font-weight: 800;
+            letter-spacing: 0.5px;
+        }
+        .brand-highlight {
+            color: #0d6efd;
+        }
+        .welcome-card {
+            background-color: #ffffff;
+            border: 1px solid #e9ecef;
+            border-radius: 12px;
+        }
+        .card {
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid #e9ecef;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            height: 100%;
+        }
+        .card-header-blue {
+            background-color: #0d6efd;
+            color: white;
+            font-weight: bold;
+        }
+        .card-header-yellow {
+            background-color: #ffc107;
+            color: #212529;
+            font-weight: bold;
+        }
+        .card-header-dark {
+            background-color: #212529;
+            color: white;
+            font-weight: bold;
+        }
+        .stat-box {
+            background-color: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 8px;
+            padding: 15px;
+            text-align: center;
+        }
+        .stat-value {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        .form-section {
+            border: 1px solid #e9ecef;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+            position: relative;
+            background-color: #fff;
+        }
+        .form-section-title {
+            position: absolute;
+            top: -12px;
+            left: 15px;
+            background-color: #fff;
+            padding: 0 10px;
+            font-weight: bold;
+            color: #0d6efd;
+        }
+        footer {
+            background-color: #212529;
+            color: #a8aeb4;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+        <div class="container">
+            <a class="navbar-brand" href="#"><span class="brand-highlight">EDU</span>PORTAL</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Schedules</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Account
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#">Профіль</a></li>
+                            <li><a class="dropdown-item" href="#">Налаштування</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item text-danger" href="#">Вийти</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+
+        <div class="welcome-card p-5 mb-4">
+            <h1 class="display-5 fw-bold text-dark">Welcome back, Academic Developer!</h1>
+            <p class="lead text-muted col-md-10 fs-5 mt-3">
+                This reference implementation demonstrates a fully responsive dashboard using the Bootstrap 5.3 grid layout, advanced system forms, panels (cards), and navigation bars.
+            </p>
+            <div class="d-flex gap-3 mt-4">
+                <button class="btn btn-primary btn-lg px-4" type="button">View Syllabus</button>
+                <button class="btn btn-outline-secondary btn-lg px-4" type="button">Quick Start</button>
+            </div>
+        </div>
+
+        <div class="row g-4 mb-5">
+            
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="card-header-blue py-3 px-3">
+                        Frontend Engineering
+                    </div>
+                    <div class="card-body d-flex flex-column justify-content-between p-4">
+                        <div>
+                            <h5 class="card-title fw-bold mb-3">Bootstrap 5 Component Mastery</h5>
+                            <p class="card-text text-muted">
+                                Learn to master responsive utilities, grid breakdowns, flex layout mappings, and unified CSS variable customizations.
+                            </p>
+                        </div>
+                        <div class="mt-4">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="small text-muted">Progress</span>
+                                <span class="small fw-bold">75%</span>
+                            </div>
+                            <div class="progress" style="height: 8px;">
+                                <div class="progress-bar bg-success" role="progressbar" style="width: 75%;" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                            <button class="btn btn-outline-primary w-100 mt-4" type="button">Resume Module</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="card-header-yellow py-3 px-3">
+                        Upcoming Deadlines
+                    </div>
+                    <div class="card-body d-flex flex-column justify-content-between p-4">
+                        <ul class="list-group list-group-flush w-100">
+                            <li class="list-group-item d-flex justify-content-between align-items-start border-0 px-0 pb-3 mb-2 border-bottom">
+                                <div class="ms-2 me-auto">
+                                    <div class="fw-bold">Grid System Layout Lab</div>
+                                    <span class="small text-muted">Due in 2 days</span>
+                                </div>
+                                <span class="badge bg-danger rounded-pill px-2.5 py-1.5">High</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-start border-0 px-0 py-3 mb-2 border-bottom">
+                                <div class="ms-2 me-auto">
+                                    <div class="fw-bold">Form Validation Hook</div>
+                                    <span class="small text-muted">Due in 5 days</span>
+                                </div>
+                                <span class="badge bg-secondary rounded-pill px-2.5 py-1.5">Medium</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-start border-0 px-0 pt-3">
+                                <div class="ms-2 me-auto">
+                                    <div class="fw-bold">Accessible Navbar Audit</div>
+                                    <span class="small text-muted">Due next week</span>
+                                </div>
+                                <span class="badge bg-info text-dark rounded-pill px-2.5 py-1.5">Low</span>
+                            </li>
+                        </ul>
+                        <button class="btn btn-dark w-100 mt-4" type="button">View All Tasks</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-4">
+                <div class="card">
+                    <div class="card-header-dark py-3 px-3">
+                        Academic Overview
+                    </div>
+                    <div class="card-body d-flex flex-column justify-content-between p-4">
+                        <div class="row g-3">
+                            <div class="col-6">
+                                <div class="stat-box">
+                                    <div class="stat-value text-primary">4.8</div>
+                                    <div class="small text-muted text-uppercase mt-1" style="font-size: 0.7rem; font-weight: 600;">Current GPA</div>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="stat-box">
+                                    <div class="stat-value text-success">12</div>
+                                    <div class="small text-muted text-uppercase mt-1" style="font-size: 0.7rem; font-weight: 600;">Passed</div>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="stat-box">
+                                    <div class="stat-value text-warning">2</div>
+                                    <div class="small text-muted text-uppercase mt-1" style="font-size: 0.7rem; font-weight: 600;">Active</div>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="stat-box">
+                                    <div class="stat-value text-info">98%</div>
+                                    <div class="small text-muted text-uppercase mt-1" style="font-size: 0.7rem; font-weight: 600;">Attendance</div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn-outline-secondary w-100 mt-4" type="button">Download Transcript</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="card p-4 p-md-5 mb-5">
+            <h2 class="fw-bold text-dark">Course Registration & Audit</h2>
+            <p class="text-muted mb-5">Please complete the configuration profile below to assign student groups and resources.</p>
+
+            <form id="registrationForm">
+                
+                <div class="form-section">
+                    <span class="form-section-title">Personal Information</span>
+                    <div class="row g-3">
+                        <div class="col-12 col-md-6">
+                            <label for="fullName" class="form-label text-muted small fw-bold">Full Name</label>
+                            <input type="text" class="form-control py-2" id="fullName" placeholder="John Doe" required>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <label for="email" class="form-label text-muted small fw-bold">Email Address</label>
+                            <input type="email" class="form-control py-2" id="email" placeholder="johndoe@university.edu" required>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <label for="password" class="form-label text-muted small fw-bold">Security Token (Password)</label>
+                            <input type="password" class="form-control py-2" id="password" placeholder="••••••••" required>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <label for="enrollmentDate" class="form-label text-muted small fw-bold">Enrollment Term Date</label>
+                            <input type="date" class="form-control py-2" id="enrollmentDate">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <span class="form-section-title">Course Preferences</span>
+                    <div class="row g-4">
+                        
+                        <div class="col-12 col-md-6">
+                            <label for="devTrack" class="form-label text-muted small fw-bold">Primary Development Track</label>
+                            <select class="form-select py-2" id="devTrack" required>
+                                <option value="" selected disabled>Choose a pathway...</option>
+                                <option value="frontend">Frontend Engineering</option>
+                                <option value="backend">Backend Engineering</option>
+                                <option value="fullstack">Fullstack Development</option>
+                            </select>
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <label class="form-label text-muted small fw-bold d-block">Prior UI Framework Experience</label>
+                            <div class="pt-2">
+                                <div class="form-check form-check-inline me-4">
+                                    <input class="form-check-input" type="radio" name="experienceOptions" id="expNone" value="none" checked>
+                                    <label class="form-check-label" for="expNone">None</label>
+                                </div>
+                                <div class="form-check form-check-inline me-4">
+                                    <input class="form-check-input" type="radio" name="experienceOptions" id="expSome" value="some">
+                                    <label class="form-check-label" for="expSome">Some (1-2 Projects)</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="experienceOptions" id="expAdvanced" value="advanced">
+                                    <label class="form-check-label" for="expAdvanced">Advanced</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <label for="goals" class="form-label text-muted small fw-bold">Statement of Academic Goals</label>
+                            <textarea class="form-control" id="goals" rows="4" placeholder="Briefly specify what you intend to build with Bootstrap layout engines..."></textarea>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" id="subscribeSwitch" checked>
+                                <label class="form-check-label" for="subscribeSwitch">Subscribe to community lab updates and framework patch notes</label>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="d-flex justify-content-end gap-3 mt-4">
+                    <button type="reset" class="btn btn-outline-danger px-4 py-2">Reset Form</button>
+                    <button type="submit" class="btn btn-success px-4 py-2">Submit Registration</button>
+                </div>
+
+            </form>
+        </div>
+
+    </div>
+
+    <footer class="text-center py-4 mt-auto">
+        <div class="container">
+            <span>&copy; 2026 EduPortal. Built as a pedagogical example for responsive CSS grids.</span>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById('registrationForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            alert('Реєстрацію успішно надіслано!');
+        });
+    </script>
+</body>
